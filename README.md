@@ -84,4 +84,4 @@ Turn on **Debug Suite** under **Debug** in the configuration menu to show a test
 ## LLM Usage
 - This mod was created with the help of a LLM, if this is not your thing then that's 100% fine.
 - Please keep discussion respectful, and remember that behind every opinion is another human being :)
-- [:)] (https://www.youtube.com/watch?v=YEXos2DJFN8)
+- [:)](https://www.youtube.com/watch?v=YEXos2DJFN8)
