@@ -2,7 +2,7 @@
 
 A mod for SPT 4.1.7+ that adds: Memory, Sniping and Night Operations skills into the game.
 
-> **Status:** Still in development. Some features still need more in-game testing, and many more skills may be added into the mod as time progresses.
+> Still in development. Some features still need more in-game testing, and many more skills may be added into the mod as time progresses.
 
 ## Skills
 
@@ -75,22 +75,6 @@ Turn on **Debug Suite** under **Debug** in the configuration menu to show a test
 | F10 | Reset counters |
 
 **Use a throw-away profile**, as these tools change your skill levels.
-
-## Building from source
-The solution has three projects:
-
-| Project | Purpose |
-|---|---|
-| `HazardousSkills` | BepInEx client plugin |
-| `HazardousSkills.Prepatch` | BepInEx prepatcher |
-| `HazardousSkills.Server` | SPT server mod |
-
-Point the project references at your own SPT install, then build the solution in Visual Studio.
-
-### Adding a skill
-1. Create a folder under `Skills` with a class that inherits `HazardSkill`.
-2. Add it to `HazardSkill.all`.
-3. Add its text and any server logic to the server project.
 
 ## Compatibility
 - **Interface 1.1 Backport:** Turn off **1.2 skills list**, it screws with some of the cut skill options in the menu and is generally not needed.
