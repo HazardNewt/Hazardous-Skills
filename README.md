@@ -80,3 +80,8 @@ Turn on **Debug Suite** under **Debug** in the configuration menu to show a test
 - **Interface 1.1 Backport:** Turn off **1.2 skills list**, it screws with some of the cut skill options in the menu and is generally not needed.
 - **SAIN:** Night Stalker is designed to work with or without it.
 - **Skills Extended:** Not required but is designed to work alongside it.
+
+## LLM Usage
+- This mod was created with the help of a LLM, if this is not your thing then that's 100% fine.
+- Please keep discussion respectful, and remember that behind every opinion is another human being :)
+- [:)] (https://www.youtube.com/watch?v=YEXos2DJFN8)
