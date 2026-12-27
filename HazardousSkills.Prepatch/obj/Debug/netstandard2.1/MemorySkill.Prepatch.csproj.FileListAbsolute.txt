@@ -1,0 +1,10 @@
+E:\Tarkov Modding\MemorySkill\MemorySkill.Prepatch\bin\Debug\netstandard2.1\MemorySkill.Prepatch.deps.json
+E:\Tarkov Modding\MemorySkill\MemorySkill.Prepatch\bin\Debug\netstandard2.1\MemorySkill.Prepatch.dll
+E:\Tarkov Modding\MemorySkill\MemorySkill.Prepatch\bin\Debug\netstandard2.1\MemorySkill.Prepatch.pdb
+E:\Tarkov Modding\MemorySkill\MemorySkill.Prepatch\obj\Debug\netstandard2.1\MemorySkill.Prepatch.csproj.AssemblyReference.cache
+E:\Tarkov Modding\MemorySkill\MemorySkill.Prepatch\obj\Debug\netstandard2.1\MemorySkill.Prepatch.GeneratedMSBuildEditorConfig.editorconfig
+E:\Tarkov Modding\MemorySkill\MemorySkill.Prepatch\obj\Debug\netstandard2.1\MemorySkill.Prepatch.AssemblyInfoInputs.cache
+E:\Tarkov Modding\MemorySkill\MemorySkill.Prepatch\obj\Debug\netstandard2.1\MemorySkill.Prepatch.AssemblyInfo.cs
+E:\Tarkov Modding\MemorySkill\MemorySkill.Prepatch\obj\Debug\netstandard2.1\MemorySkill.Prepatch.csproj.CoreCompileInputs.cache
+E:\Tarkov Modding\MemorySkill\MemorySkill.Prepatch\obj\Debug\netstandard2.1\MemorySkill.Prepatch.dll
+E:\Tarkov Modding\MemorySkill\MemorySkill.Prepatch\obj\Debug\netstandard2.1\MemorySkill.Prepatch.pdb
