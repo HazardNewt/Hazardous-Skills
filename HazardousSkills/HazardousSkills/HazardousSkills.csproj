@@ -1,0 +1,38 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+		<TargetFramework>netstandard2.1</TargetFramework>
+		<LangVersion>latest</LangVersion>
+		<SptDir>G:\SPT 4.1.7</SptDir>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<Reference Include="Assembly-CSharp" HintPath="$(SptDir)\EscapeFromTarkov_Data\Managed\Assembly-CSharp.dll" Private="false" />
+		<Reference Include="UnityEngine" HintPath="$(SptDir)\EscapeFromTarkov_Data\Managed\UnityEngine.dll" Private="false" />
+		<Reference Include="UnityEngine.CoreModule" HintPath="$(SptDir)\EscapeFromTarkov_Data\Managed\UnityEngine.CoreModule.dll" Private="false" />
+		<Reference Include="BepInEx" HintPath="$(SptDir)\BepInEx\core\BepInEx.dll" Private="false" />
+		<Reference Include="0Harmony" HintPath="$(SptDir)\BepInEx\core\0Harmony.dll" Private="false" />
+		<Reference Include="spt-reflection" HintPath="$(SptDir)\BepInEx\plugins\spt\spt-reflection.dll" Private="false" />
+		<Reference Include="UnityEngine.IMGUIModule">
+		  <HintPath>G:\SPT 4.1.7\EscapeFromTarkov_Data\Managed\UnityEngine.IMGUIModule.dll</HintPath>
+		</Reference>
+		<Reference Include="UnityEngine.TextRenderingModule">
+		  <HintPath>G:\SPT 4.1.7\EscapeFromTarkov_Data\Managed\UnityEngine.TextRenderingModule.dll</HintPath>
+		</Reference>
+		<Reference Include="UnityEngine.UI" HintPath="$(SptDir)\EscapeFromTarkov_Data\Managed\UnityEngine.UI.dll" Private="false" />
+		<Reference Include="UnityEngine.ImageConversionModule" HintPath="$(SptDir)\EscapeFromTarkov_Data\Managed\UnityEngine.ImageConversionModule.dll" Private="false" />
+		<Reference Include="Sirenix.Serialization" HintPath="$(SptDir)\EscapeFromTarkov_Data\Managed\Sirenix.Serialization.dll" Private="false" />
+		<Reference Include="Comfort" HintPath="$(SptDir)\EscapeFromTarkov_Data\Managed\Comfort.dll" Private="false" />
+		<Reference Include="bsg.console.core" HintPath="$(SptDir)\EscapeFromTarkov_Data\Managed\bsg.console.core.dll" Private="false" />
+		<Reference Include="spt-common" HintPath="$(SptDir)\BepInEx\plugins\spt\spt-common.dll" Private="false" />
+	</ItemGroup>
+
+	<Target Name="CopyToGame" AfterTargets="Build">
+		<ItemGroup>
+			<IconFiles Include="$(ProjectDir)Icons\*.png" />
+		</ItemGroup>
+		<Copy SourceFiles="$(TargetPath)" DestinationFolder="$(SptDir)\BepInEx\plugins\HazardousSkills" />
+		<Copy SourceFiles="@(IconFiles)" DestinationFolder="$(SptDir)\BepInEx\plugins\HazardousSkills\Icons" />
+	</Target>
+	
+</Project>
