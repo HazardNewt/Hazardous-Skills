@@ -1,0 +1,13 @@
+E:\Tarkov Modding\MemorySkill\MemorySkill.Server\bin\Debug\net10.0\MemorySkill.Server.deps.json
+E:\Tarkov Modding\MemorySkill\MemorySkill.Server\bin\Debug\net10.0\MemorySkill.Server.dll
+E:\Tarkov Modding\MemorySkill\MemorySkill.Server\bin\Debug\net10.0\MemorySkill.Server.pdb
+E:\Tarkov Modding\MemorySkill\MemorySkill.Server\obj\Debug\net10.0\MemorySkill.Server.csproj.AssemblyReference.cache
+E:\Tarkov Modding\MemorySkill\MemorySkill.Server\obj\Debug\net10.0\MemorySkill.Server.GeneratedMSBuildEditorConfig.editorconfig
+E:\Tarkov Modding\MemorySkill\MemorySkill.Server\obj\Debug\net10.0\MemorySkill.Server.AssemblyInfoInputs.cache
+E:\Tarkov Modding\MemorySkill\MemorySkill.Server\obj\Debug\net10.0\MemorySkill.Server.AssemblyInfo.cs
+E:\Tarkov Modding\MemorySkill\MemorySkill.Server\obj\Debug\net10.0\MemorySkill.Server.csproj.CoreCompileInputs.cache
+E:\Tarkov Modding\MemorySkill\MemorySkill.Server\obj\Debug\net10.0\MemorySkill.Server.dll
+E:\Tarkov Modding\MemorySkill\MemorySkill.Server\obj\Debug\net10.0\refint\MemorySkill.Server.dll
+E:\Tarkov Modding\MemorySkill\MemorySkill.Server\obj\Debug\net10.0\MemorySkill.Server.pdb
+E:\Tarkov Modding\MemorySkill\MemorySkill.Server\obj\Debug\net10.0\ref\MemorySkill.Server.dll
+E:\Tarkov Modding\MemorySkill\MemorySkill.Server\obj\Debug\net10.0\MemorySk.5A079B68.Up2Date
