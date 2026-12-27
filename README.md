@@ -1,6 +1,6 @@
 # Hazardous Skills
 
-A mod for SPT 4.1.7+ that adds: Memory, Sniping and Night Operations into the game.
+A mod for SPT 4.1.7+ reintroduces three previously cut skills: Memory, Sniping, and Night Operations back into the game.
 
 > Still in development. Some features still need more in-game testing, and many more skills may be added into the mod as time progresses.
 
