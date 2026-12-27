@@ -54,7 +54,7 @@ Press **F12** in game to open the BepInEx configuration menu. Each skill can be 
 ## Debugging
 
 ### Console commands
-These work both in and out of raid. Skill names are `Memory`, `Sniping` and `NightOps`.
+These work both in and out of raid. Skill names are `Memory`, `Sniping` and `NightOps` (Should work with vanilla too).
 
 | Command | Description |
 |---|---|
@@ -73,8 +73,6 @@ Turn on **Debug Suite** under **Debug** in the configuration menu to show a test
 | F8 | Fake a 150 m headshot |
 | F9 | Fake a night kill |
 | F10 | Reset counters |
-
-**Use a throw-away profile**, as these tools change your skill levels.
 
 ## Compatibility
 - **Interface 1.1 Backport:** Turn off **1.2 skills list**, it screws with some of the cut skill options in the menu and is generally not needed.
