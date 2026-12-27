@@ -45,7 +45,7 @@ Earns XP from moving and getting kills at night. (Night is defined as 22:00 to 0
 BepInEx/patchers/HazardousSkills.Prepatch.dll
 BepInEx/plugins/HazardousSkills/HazardousSkills.dll
 BepInEx/plugins/HazardousSkills/icons/
-SPT/user/mods/HazardousSkills.Server/
+SPT_Runtime/user/mods/HazardousSkills.Server/
 ```
 
 ## Configuration
