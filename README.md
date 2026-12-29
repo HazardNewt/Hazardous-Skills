@@ -83,3 +83,9 @@ Turn on **Debug Suite** under **Debug** in the configuration menu to show a test
 - This mod was created with the help of a LLM, if this is not your thing then that's 100% fine.
 - Please keep discussion respectful, and remember that behind every opinion is another human being.
 - [:)](https://www.youtube.com/watch?v=YEXos2DJFN8)
+
+## Footnote
+
+Going forward, I will no longer be vibe-coding with my mods. Most of it has felt rather empty and soulless, and it makes me somewhat ashamed to work on something when I barely understand its inner workings.
+
+It will likely take me a while to learn C#, so in the meantime, you’re free to create forks, fix or develop the mods further, or even steal any of the ideas from them for your own mods. ;)
